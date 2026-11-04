@@ -1,0 +1,143 @@
+.reference {
+  margin-top: 1rem;
+}
+
+.versions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.version {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--ifm-toc-border-color);
+  border-radius: 999px;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+.version:hover {
+  border-color: var(--ifm-color-primary);
+}
+
+.version:active {
+  transform: scale(0.96);
+}
+
+.versionActive {
+  background: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: #16171a;
+}
+
+/* Swagger UI has no theme support: map it onto the Docusaurus variables so it follows light and dark. */
+.reference :global(.swagger-ui) {
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-base);
+}
+
+.reference :global(.swagger-ui .info) {
+  margin: 0 0 1.5rem;
+}
+
+.reference :global(.swagger-ui .info .title),
+.reference :global(.swagger-ui .info p),
+.reference :global(.swagger-ui .info li),
+.reference :global(.swagger-ui .opblock-tag),
+.reference :global(.swagger-ui .opblock-tag small),
+.reference :global(.swagger-ui .opblock .opblock-summary-description),
+.reference :global(.swagger-ui .opblock .opblock-summary-path),
+.reference :global(.swagger-ui .opblock-description-wrapper p),
+.reference :global(.swagger-ui .opblock-external-docs-wrapper p),
+.reference :global(.swagger-ui .opblock-title_normal p),
+.reference :global(.swagger-ui .responses-inner h4),
+.reference :global(.swagger-ui .responses-inner h5),
+.reference :global(.swagger-ui .tab li),
+.reference :global(.swagger-ui table thead tr td),
+.reference :global(.swagger-ui table thead tr th),
+.reference :global(.swagger-ui .parameter__name),
+.reference :global(.swagger-ui .parameter__type),
+.reference :global(.swagger-ui .response-col_status),
+.reference :global(.swagger-ui .response-col_description),
+.reference :global(.swagger-ui .model),
+.reference :global(.swagger-ui .model-title),
+.reference :global(.swagger-ui .prop-type),
+.reference :global(.swagger-ui label),
+.reference :global(.swagger-ui .dialog-ux .modal-ux-header h3),
+.reference :global(.swagger-ui .dialog-ux .modal-ux-content p) {
+  color: var(--ifm-font-color-base);
+}
+
+.reference :global(.swagger-ui .opblock-tag) {
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+}
+
+.reference :global(.swagger-ui .opblock-tag:hover) {
+  background: var(--ifm-hover-overlay);
+}
+
+.reference :global(.swagger-ui .scheme-container),
+.reference :global(.swagger-ui .dialog-ux .modal-ux),
+.reference :global(.swagger-ui .opblock .opblock-section-header) {
+  background: var(--ifm-background-surface-color);
+  box-shadow: none;
+}
+
+.reference :global(.swagger-ui .opblock-body pre.microlight),
+.reference :global(.swagger-ui .highlight-code > .microlight) {
+  background: var(--ifm-code-background) !important;
+  color: var(--ifm-font-color-base) !important;
+}
+
+.reference :global(.swagger-ui input[type='text']),
+.reference :global(.swagger-ui input[type='search']),
+.reference :global(.swagger-ui input[type='password']),
+.reference :global(.swagger-ui textarea),
+.reference :global(.swagger-ui select) {
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  border: 1px solid var(--ifm-toc-border-color);
+  border-radius: var(--ifm-global-radius);
+}
+
+.reference :global(.swagger-ui .btn) {
+  color: var(--ifm-font-color-base);
+  border-color: var(--ifm-toc-border-color);
+  border-radius: var(--ifm-global-radius);
+  transition: background-color 0.15s, transform 0.1s;
+}
+
+.reference :global(.swagger-ui .btn:active) {
+  transform: scale(0.97);
+}
+
+.reference :global(.swagger-ui .btn.execute) {
+  background: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: #16171a;
+}
+
+.reference :global(.swagger-ui .opblock.opblock-get) {
+  background: transparent;
+  border-color: var(--ifm-color-primary);
+}
+
+.reference :global(.swagger-ui .opblock.opblock-get .opblock-summary-method) {
+  background: var(--ifm-color-primary);
+  color: #16171a;
+}
+
+.reference :global(.swagger-ui svg:not(:root)) {
+  fill: var(--ifm-font-color-base);
+}
+
+.reference :global(.swagger-ui .model-box),
+.reference :global(.swagger-ui section.models) {
+  background: transparent;
+  border-color: var(--ifm-toc-border-color);
+}

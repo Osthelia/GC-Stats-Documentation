@@ -19,4 +19,4 @@ There are two ways to get a key:
 
 Partner keys can also receive [webhooks](/api/webhooks): GC Stats calls your HTTPS endpoints when a match, a tournament, a team or a player changes, so you don't have to poll.
 
-The full, generated endpoint reference — every route, parameter, and response shape — lives under **API > Reference** in the sidebar, and is kept in sync with the API's OpenAPI specification.
+The full endpoint [reference](/api/reference) lists every route, parameter, and response shape, and is kept in sync with the API's OpenAPI specification.

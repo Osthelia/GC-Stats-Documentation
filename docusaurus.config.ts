@@ -1,11 +1,5 @@
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import type * as OpenApiPlugin from 'docusaurus-plugin-openapi-docs';
-
-// Once the API exposes its spec publicly, set OPENAPI_SPEC_URL (e.g. to
-// https://gc-stats.app/api/openapi.json) and the plugin will fetch it over
-// HTTP on every `gen-api-docs` run instead of reading the local copy.
-const OPENAPI_SPEC_PATH = process.env.OPENAPI_SPEC_URL ?? 'openapi/gc-stats.json';
 
 const config: Config = {
   title: 'GC Stats',
@@ -61,7 +55,6 @@ const config: Config = {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
           showLastUpdateTime: true,
-          docItemComponent: '@theme/ApiItem',
         },
         blog: false,
         theme: {
@@ -71,33 +64,7 @@ const config: Config = {
     ],
   ],
 
-  plugins: [
-    [
-      'docusaurus-plugin-openapi-docs',
-      {
-        id: 'api',
-        docsPluginId: 'classic',
-        config: {
-          gcstats: {
-            specPath: OPENAPI_SPEC_PATH,
-            outputDir: 'docs/api/reference',
-            sidebarOptions: {
-              groupPathsBy: 'tag',
-              categoryLinkSource: 'tag',
-            },
-          } satisfies OpenApiPlugin.Options,
-        },
-      },
-    ],
-  ],
-
-  themes: ['docusaurus-theme-openapi-docs'],
-
   themeConfig: {
-    api: {
-      authPersistance: 'localStorage',
-    },
-
     colorMode: {
       defaultMode: 'dark',
       disableSwitch: false,

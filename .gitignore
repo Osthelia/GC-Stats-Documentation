@@ -3,7 +3,7 @@ build/
 .docusaurus/
 .env
 .DS_Store
-docs/api/reference/
+static/openapi.json
 
 .idea
 .vscode

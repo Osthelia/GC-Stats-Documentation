@@ -19,4 +19,4 @@ Il y a deux façons d'obtenir une clé :
 
 Les clés partenaires peuvent aussi recevoir des [webhooks](/api/webhooks) : GC Stats appelle vos endpoints HTTPS quand un match, un tournoi, une équipe ou un joueur change, sans que vous ayez à interroger l'API en boucle.
 
-La référence complète et générée des endpoints — chaque route, paramètre et forme de réponse — se trouve sous **API > Référence** dans la barre latérale, et est maintenue synchronisée avec la spécification OpenAPI de l'API.
+La [référence](/api/reference) complète des endpoints liste chaque route, paramètre et forme de réponse, et reste synchronisée avec la spécification OpenAPI de l'API.

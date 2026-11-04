@@ -1,5 +1,4 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
-import apiSidebar from './docs/api/reference/sidebar';
 
 const sidebars: SidebarsConfig = {
   docsSidebar: [
@@ -32,11 +31,7 @@ const sidebars: SidebarsConfig = {
         'api/public-keys',
         'api/webhooks',
         'api/errors',
-        {
-          type: 'category',
-          label: 'Reference',
-          items: apiSidebar,
-        },
+        'api/reference',
       ],
     },
   ],
